@@ -8,8 +8,8 @@
 
 >router.update()
 
-@returns: Finds target feedback with get, and uses post to update feedback after searching by Id, Major, and name.
+>@returns: Finds target feedback with get, and uses post to update feedback after searching by Id, Major, and name.
 
 >router.delete
 
-@returns: Deletes a feedback after finding by get, and uses post to replace it.
+>@returns: Deletes a feedback after finding by get, and uses post to replace it.
